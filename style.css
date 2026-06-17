@@ -1,0 +1,65 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-image: url("https://images.unsplash.com/photo-1506318137071-a8e063b4bec0?q=80&w=1920");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    font-family: sans-serif;
+    color: #ffffff;
+}
+
+.welcome-container {
+    background-color: rgba(20, 20, 27, 0.85);
+    width: 480px;
+    margin: 60px auto;
+    padding: 40px 30px;
+    border-radius: 12px;
+    text-align: center;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.welcome-header {
+    margin-bottom: 25px;
+}
+
+.welcome-header .logo {
+    font-size: 32px;
+    color: #00ff88;
+    margin-bottom: 5px;
+}
+
+.welcome-header p {
+    color: #a0a0a0;
+    font-size: 14px;
+}
+
+.welcome-content {
+    margin-bottom: 35px;
+    text-align: left;
+}
+
+.welcome-content p {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #e0e0e0;
+    margin-bottom: 15px;
+}
+
+.welcome-buttons a {
+    display: block;
+    text-decoration: none;
+    padding: 12px;
+    border-radius: 4px;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.welcome-buttons .btn-secondary {
+    background-color: #00ff88;
+    color: #1e1e24;
+}
